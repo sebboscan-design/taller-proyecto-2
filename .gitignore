@@ -1,4 +1,23 @@
+# OJO: el .gitignore del Proyecto 2 tenia la linea "taller" para ignorar el
+# ejecutable. En el Proyecto 3 eso haria que git ignore la CARPETA taller/
+# completa. Por eso los ejecutables se nombran con "/" adelante (solo en la
+# raiz) y con su nombre exacto.
+
+# ejecutables
+/taller_p2
+/taller_p2.exe
+/tallermecanico
+/tallermecanico.exe
+/prueba_setters
+/verificar_lectura
 *.exe
-taller
+
+# compilacion
+obj/
+*.o
+*.d
+
+# generado al correr el programa o las pruebas
 backup_*/
 experimento.bin
+pruebas/regresion/ejecucion/
