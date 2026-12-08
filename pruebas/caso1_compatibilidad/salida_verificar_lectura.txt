@@ -1,0 +1,28 @@
+Vehiculos (placa, anio, eliminado):
+  1 AB123CD 2015
+  2 XY987ZW 2009
+  3 JK456LM 2018 ELIMINADO
+  4 DF234GH 2016
+  5 GH567JK 2019
+  6 MN890PQ 2014
+  7 PQ321RS 2020
+  8 TU654VW 2017
+  9 WX789YZ 2016
+Registros leidos: 9 vehiculos, 4 mecanicos, 16 repuestos, 10 ordenes
+Orden #2 (CERRADA): 15 lineas, total 554
+  repuesto 1 x1 a 25
+  repuesto 2 x1 a 12.5
+  repuesto 3 x1 a 8
+  repuesto 4 x1 a 15
+  repuesto 5 x1 a 85
+  repuesto 6 x1 a 40
+  repuesto 7 x1 a 120
+  repuesto 8 x1 a 9.5
+  repuesto 9 x1 a 11
+  repuesto 10 x4 a 7.5
+  repuesto 11 x1 a 10
+  repuesto 12 x1 a 55
+  repuesto 13 x1 a 45
+  repuesto 14 x1 a 22
+  repuesto 15 x1 a 6
+Posicion calculada del vehiculo 5: byte 1168
