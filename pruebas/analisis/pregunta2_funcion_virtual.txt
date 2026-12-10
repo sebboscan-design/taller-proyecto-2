@@ -1,0 +1,10 @@
+$ g++ -std=c++17 -Wall -Wextra -c vehiculos/Vehiculo.cpp -o /tmp/x.o
+In file included from vehiculos/Vehiculo.cpp:1:
+vehiculos/Vehiculo.hpp:105:32: error: static assertion failed: Vehiculo debe medir 288 bytes, como en el Proyecto 2
+  105 | static_assert(sizeof(Vehiculo) == 288, "Vehiculo debe medir 288 bytes, como en el Proyecto 2");
+      |               ~~~~~~~~~~~~~~~~~^~~~~~
+vehiculos/Vehiculo.hpp:105:32: note: the comparison reduces to '(296 == 288)'
+vehiculos/Vehiculo.hpp:106:53: error: static assertion failed: Vehiculo debe poder escribirse byte a byte
+  106 | static_assert(std::is_trivially_copyable<Vehiculo>::value, "Vehiculo debe poder escribirse byte a byte");
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+(codigo de salida: 1)

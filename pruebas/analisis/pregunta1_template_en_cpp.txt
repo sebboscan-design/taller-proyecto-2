@@ -1,0 +1,12 @@
+$ make 2>&1 | grep -v '^g++'
+/usr/bin/ld: obj/vehiculos/OperacionesVehiculos.o: in function `OperacionesVehiculos::registrar(Vehiculo, int&)':
+OperacionesVehiculos.cpp:(.text+0xa1): undefined reference to `bool GestorArchivos::guardar<Vehiculo>(char const*, Vehiculo&)'
+/usr/bin/ld: obj/mecanicos/OperacionesMecanicos.o: in function `OperacionesMecanicos::registrar(Mecanico, int&)':
+OperacionesMecanicos.cpp:(.text+0x141): undefined reference to `bool GestorArchivos::guardar<Mecanico>(char const*, Mecanico&)'
+/usr/bin/ld: obj/repuestos/OperacionesRepuestos.o: in function `OperacionesRepuestos::registrar(Repuesto, int&)':
+OperacionesRepuestos.cpp:(.text+0xa1): undefined reference to `bool GestorArchivos::guardar<Repuesto>(char const*, Repuesto&)'
+/usr/bin/ld: obj/ordenes/OperacionesOrdenes.o: in function `OperacionesOrdenes::abrir(int, int, int, char const*, int&)':
+OperacionesOrdenes.cpp:(.text+0x268): undefined reference to `bool GestorArchivos::guardar<OrdenServicio>(char const*, OrdenServicio&)'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:35: tallermecanico] Error 1
+(codigo de salida: 0)

@@ -1,0 +1,6 @@
+$ g++ -std=c++17 -Wall -Wextra -c vehiculos/Vehiculo.cpp -o /tmp/x.o
+In file included from vehiculos/Vehiculo.cpp:1:
+vehiculos/Vehiculo.hpp:106:53: error: static assertion failed: Vehiculo debe poder escribirse byte a byte
+  106 | static_assert(std::is_trivially_copyable<Vehiculo>::value, "Vehiculo debe poder escribirse byte a byte");
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+(codigo de salida: 1)
