@@ -1,0 +1,104 @@
+Regresion Proyecto 3 vs Proyecto 2 - 2026-11-24 22:43
+
+Caso 1a: 0 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 1b: 0 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 2: 0 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 3a: 1 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 3b: 1 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 3c: 2 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 4a: 1 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 4b: 1 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 5a: 2 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 5b: 0 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 6: 3 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 7a: 1 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 7b: 0 linea(s) distintas en crudo -> IGUAL sin fechas
+Caso 8: 12 linea(s) distintas en crudo -> IGUAL sin fechas
+
+Casos con diferencias que no son fechas: 0
+
+===== diff crudo completo (solo deben aparecer fechas) =====
+--- caso 1a ---
+--- caso 1b ---
+--- caso 2 ---
+--- caso 3a ---
+79c79
+<   Estado   : ABIERTA           Apertura: 2026-11-14
+---
+>   Estado   : ABIERTA           Apertura: 2026-11-24
+--- caso 3b ---
+90c90
+<   Estado   : ABIERTA           Apertura: 2026-11-14
+---
+>   Estado   : ABIERTA           Apertura: 2026-11-24
+--- caso 3c ---
+27,28c27,28
+<   Estado   : CERRADA           Apertura: 2026-11-14
+<                                Cierre  : 2026-11-14
+---
+>   Estado   : CERRADA           Apertura: 2026-11-24
+>                                Cierre  : 2026-11-24
+--- caso 4a ---
+413c413
+<   Estado   : ABIERTA           Apertura: 2026-11-14
+---
+>   Estado   : ABIERTA           Apertura: 2026-11-24
+--- caso 4b ---
+27c27
+<   Estado   : ABIERTA           Apertura: 2026-11-14
+---
+>   Estado   : ABIERTA           Apertura: 2026-11-24
+--- caso 5a ---
+89,90c89,90
+<   Estado   : ANULADA           Apertura: 2026-11-14
+<                                Cierre  : 2026-11-14
+---
+>   Estado   : ANULADA           Apertura: 2026-11-24
+>                                Cierre  : 2026-11-24
+--- caso 5b ---
+--- caso 6 ---
+140c140
+< #2     2026-11-14  XY987ZW - Chevrolet Aveo    Ana Villalobos (BAJA)   CERRADA       554.00
+---
+> #2     2026-11-24  XY987ZW - Chevrolet Aveo    Ana Villalobos (BAJA)   CERRADA       554.00
+156,157c156,157
+<   Estado   : CERRADA           Apertura: 2026-11-14
+<                                Cierre  : 2026-11-14
+---
+>   Estado   : CERRADA           Apertura: 2026-11-24
+>                                Cierre  : 2026-11-24
+--- caso 7a ---
+18c18
+< Seleccione una opcion (0-2): Backup creado en la carpeta: backup_2026-11-14_13-45
+---
+> Seleccione una opcion (0-2): Backup creado en la carpeta: backup_2026-11-24_22-43
+--- caso 7b ---
+--- caso 8 ---
+647,656c647,656
+< #1     2026-11-14  AB123CD - Toyota Corolla    Jose Perez              ANULADA       208.00
+< #2     2026-11-14  XY987ZW - Chevrolet Aveo    Ana Villalobos (BAJA)   CERRADA       554.00
+< #3     2026-11-14  PQ321RS - Nissan Sentra     Jose Perez              ABIERTA         0.00
+< #4     2026-11-14  AB123CD - Toyota Corolla    Jose Perez              CERRADA       228.00
+< #5     2026-11-14  XY987ZW - Chevrolet Aveo    Luis Fuenmayor          CERRADA       271.50
+< #6     2026-11-14  DF234GH - Hyundai Accent    Luis Fuenmayor          CERRADA       394.00
+< #7     2026-11-14  GH567JK - Kia Rio           Carla Urdaneta          ABIERTA       115.00
+< #8     2026-11-14  MN890PQ - Renault Logan     Jose Perez              ANULADA        95.00
+< #9     2026-11-14  TU654VW - Mazda 3           Luis Fuenmayor          CERRADA        89.00
+< #10    2026-11-14  WX789YZ - Honda Civic       Carla Urdaneta          CERRADA       197.50
+---
+> #1     2026-11-24  AB123CD - Toyota Corolla    Jose Perez              ANULADA       208.00
+> #2     2026-11-24  XY987ZW - Chevrolet Aveo    Ana Villalobos (BAJA)   CERRADA       554.00
+> #3     2026-11-24  PQ321RS - Nissan Sentra     Jose Perez              ABIERTA         0.00
+> #4     2026-11-24  AB123CD - Toyota Corolla    Jose Perez              CERRADA       228.00
+> #5     2026-11-24  XY987ZW - Chevrolet Aveo    Luis Fuenmayor          CERRADA       271.50
+> #6     2026-11-24  DF234GH - Hyundai Accent    Luis Fuenmayor          CERRADA       394.00
+> #7     2026-11-24  GH567JK - Kia Rio           Carla Urdaneta          ABIERTA       115.00
+> #8     2026-11-24  MN890PQ - Renault Logan     Jose Perez              ANULADA        95.00
+> #9     2026-11-24  TU654VW - Mazda 3           Luis Fuenmayor          CERRADA        89.00
+> #10    2026-11-24  WX789YZ - Honda Civic       Carla Urdaneta          CERRADA       197.50
+692,693c692,693
+< #1     2026-11-14  AB123CD - Toyota Corolla    Jose Perez              ANULADA       208.00
+< #4     2026-11-14  AB123CD - Toyota Corolla    Jose Perez              CERRADA       228.00
+---
+> #1     2026-11-24  AB123CD - Toyota Corolla    Jose Perez              ANULADA       208.00
+> #4     2026-11-24  AB123CD - Toyota Corolla    Jose Perez              CERRADA       228.00
