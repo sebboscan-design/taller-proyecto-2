@@ -1,0 +1,52 @@
+$ make clean
+rm -rf obj tallermecanico tallermecanico.exe
+
+$ make
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c main.cpp -o obj/main.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c taller/OperacionesTaller.cpp -o obj/taller/OperacionesTaller.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c taller/Taller.cpp -o obj/taller/Taller.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c vehiculos/OperacionesVehiculos.cpp -o obj/vehiculos/OperacionesVehiculos.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c vehiculos/Vehiculo.cpp -o obj/vehiculos/Vehiculo.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c mecanicos/Mecanico.cpp -o obj/mecanicos/Mecanico.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c mecanicos/OperacionesMecanicos.cpp -o obj/mecanicos/OperacionesMecanicos.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c repuestos/OperacionesRepuestos.cpp -o obj/repuestos/OperacionesRepuestos.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c repuestos/Repuesto.cpp -o obj/repuestos/Repuesto.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c ordenes/DetalleOrden.cpp -o obj/ordenes/DetalleOrden.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c ordenes/OperacionesOrdenes.cpp -o obj/ordenes/OperacionesOrdenes.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c ordenes/OrdenServicio.cpp -o obj/ordenes/OrdenServicio.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c reportes/OperacionesReportes.cpp -o obj/reportes/OperacionesReportes.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c mantenimiento/OperacionesMantenimiento.cpp -o obj/mantenimiento/OperacionesMantenimiento.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c persistencia/GestorArchivos.cpp -o obj/persistencia/GestorArchivos.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/Interfaz.cpp -o obj/interfaz/Interfaz.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazComunes.cpp -o obj/interfaz/InterfazComunes.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazEntrada.cpp -o obj/interfaz/InterfazEntrada.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazMantenimiento.cpp -o obj/interfaz/InterfazMantenimiento.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazMecanicos.cpp -o obj/interfaz/InterfazMecanicos.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazOrdenes.cpp -o obj/interfaz/InterfazOrdenes.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazReportes.cpp -o obj/interfaz/InterfazReportes.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazRepuestos.cpp -o obj/interfaz/InterfazRepuestos.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazVehiculos.cpp -o obj/interfaz/InterfazVehiculos.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c utilidades/Formatos.cpp -o obj/utilidades/Formatos.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c utilidades/Validaciones.cpp -o obj/utilidades/Validaciones.o
+g++ -std=c++17 -Wall -Wextra obj/main.o obj/taller/OperacionesTaller.o obj/taller/Taller.o obj/vehiculos/OperacionesVehiculos.o obj/vehiculos/Vehiculo.o obj/mecanicos/Mecanico.o obj/mecanicos/OperacionesMecanicos.o obj/repuestos/OperacionesRepuestos.o obj/repuestos/Repuesto.o obj/ordenes/DetalleOrden.o obj/ordenes/OperacionesOrdenes.o obj/ordenes/OrdenServicio.o obj/reportes/OperacionesReportes.o obj/mantenimiento/OperacionesMantenimiento.o obj/persistencia/GestorArchivos.o obj/interfaz/Interfaz.o obj/interfaz/InterfazComunes.o obj/interfaz/InterfazEntrada.o obj/interfaz/InterfazMantenimiento.o obj/interfaz/InterfazMecanicos.o obj/interfaz/InterfazOrdenes.o obj/interfaz/InterfazReportes.o obj/interfaz/InterfazRepuestos.o obj/interfaz/InterfazVehiculos.o obj/utilidades/Formatos.o obj/utilidades/Validaciones.o -o tallermecanico
+
+$ touch repuestos/Repuesto.cpp   (simula que se modifico solo ese .cpp)
+
+$ make
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c repuestos/Repuesto.cpp -o obj/repuestos/Repuesto.o
+g++ -std=c++17 -Wall -Wextra obj/main.o obj/taller/OperacionesTaller.o obj/taller/Taller.o obj/vehiculos/OperacionesVehiculos.o obj/vehiculos/Vehiculo.o obj/mecanicos/Mecanico.o obj/mecanicos/OperacionesMecanicos.o obj/repuestos/OperacionesRepuestos.o obj/repuestos/Repuesto.o obj/ordenes/DetalleOrden.o obj/ordenes/OperacionesOrdenes.o obj/ordenes/OrdenServicio.o obj/reportes/OperacionesReportes.o obj/mantenimiento/OperacionesMantenimiento.o obj/persistencia/GestorArchivos.o obj/interfaz/Interfaz.o obj/interfaz/InterfazComunes.o obj/interfaz/InterfazEntrada.o obj/interfaz/InterfazMantenimiento.o obj/interfaz/InterfazMecanicos.o obj/interfaz/InterfazOrdenes.o obj/interfaz/InterfazReportes.o obj/interfaz/InterfazRepuestos.o obj/interfaz/InterfazVehiculos.o obj/utilidades/Formatos.o obj/utilidades/Validaciones.o -o tallermecanico
+
+$ make   (sin cambios)
+make: Nothing to be done for 'all'.
+
+$ touch repuestos/Repuesto.hpp   (en cambio, si se toca el .hpp...)
+$ make
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c repuestos/OperacionesRepuestos.cpp -o obj/repuestos/OperacionesRepuestos.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c repuestos/Repuesto.cpp -o obj/repuestos/Repuesto.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c ordenes/OperacionesOrdenes.cpp -o obj/ordenes/OperacionesOrdenes.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c reportes/OperacionesReportes.cpp -o obj/reportes/OperacionesReportes.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c mantenimiento/OperacionesMantenimiento.cpp -o obj/mantenimiento/OperacionesMantenimiento.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazOrdenes.cpp -o obj/interfaz/InterfazOrdenes.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazReportes.cpp -o obj/interfaz/InterfazReportes.o
+g++ -std=c++17 -Wall -Wextra -MMD -MP -c interfaz/InterfazRepuestos.cpp -o obj/interfaz/InterfazRepuestos.o
+g++ -std=c++17 -Wall -Wextra obj/main.o obj/taller/OperacionesTaller.o obj/taller/Taller.o obj/vehiculos/OperacionesVehiculos.o obj/vehiculos/Vehiculo.o obj/mecanicos/Mecanico.o obj/mecanicos/OperacionesMecanicos.o obj/repuestos/OperacionesRepuestos.o obj/repuestos/Repuesto.o obj/ordenes/DetalleOrden.o obj/ordenes/OperacionesOrdenes.o obj/ordenes/OrdenServicio.o obj/reportes/OperacionesReportes.o obj/mantenimiento/OperacionesMantenimiento.o obj/persistencia/GestorArchivos.o obj/interfaz/Interfaz.o obj/interfaz/InterfazComunes.o obj/interfaz/InterfazEntrada.o obj/interfaz/InterfazMantenimiento.o obj/interfaz/InterfazMecanicos.o obj/interfaz/InterfazOrdenes.o obj/interfaz/InterfazReportes.o obj/interfaz/InterfazRepuestos.o obj/interfaz/InterfazVehiculos.o obj/utilidades/Formatos.o obj/utilidades/Validaciones.o -o tallermecanico

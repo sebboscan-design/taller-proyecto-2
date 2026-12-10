@@ -1,0 +1,7 @@
+Tamano de repuestos.bin ANTES: 3344 bytes
+Tamano de repuestos.bin DESPUES: 3344 bytes
+datos/mecanicos.bin: OK
+datos/ordenes.bin: OK
+datos/repuestos.bin: OK
+datos/taller.bin: OK
+datos/vehiculos.bin: OK

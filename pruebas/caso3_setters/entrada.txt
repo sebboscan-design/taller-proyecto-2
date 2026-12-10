@@ -1,0 +1,28 @@
+1
+3
+AB123CD
+Toyota
+Corolla
+1900
+Maria Gonzalez
+V-12345678
+0414-1112233
+s
+2
+2
+AB123CD
+0
+3
+1
+TST-000
+Repuesto de prueba
+Generica
+0
+5
+1
+s
+2
+TST
+0
+0
+s

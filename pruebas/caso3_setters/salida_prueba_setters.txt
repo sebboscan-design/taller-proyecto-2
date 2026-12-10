@@ -1,0 +1,7 @@
+Anio inicial: 2015
+setAnio(1900) -> RECHAZADO
+Anio despues: 2015 (conserva el anterior)
+setKilometraje(1000) con 46000 actuales -> RECHAZADO
+Kilometraje despues: 46000
+Repuesto con precio 0 -> estaCompleto() = false (OperacionesRepuestos::registrar lo rechaza antes de abrir el archivo)
+setPrecio(0) sobre un repuesto de 10.00 -> RECHAZADO, precio sigue en 10

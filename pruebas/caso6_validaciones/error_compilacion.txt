@@ -1,0 +1,13 @@
+$ g++ -std=c++17 -Wall -Wextra -c main.cpp -o /tmp/x.o
+main.cpp: In function 'int main()':
+main.cpp:11:18: error: use of deleted function 'Validaciones::Validaciones()'
+   11 |     Validaciones v; // CAMBIO TEMPORAL DEL CASO DE USO 6
+      |                  ^
+In file included from main.cpp:8:
+utilidades/Validaciones.hpp:16:5: note: declared here
+   16 |     Validaciones() = delete;
+      |     ^~~~~~~~~~~~
+main.cpp:11:18: warning: unused variable 'v' [-Wunused-variable]
+   11 |     Validaciones v; // CAMBIO TEMPORAL DEL CASO DE USO 6
+      |                  ^
+(codigo de salida: 1)

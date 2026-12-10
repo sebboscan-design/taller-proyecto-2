@@ -1,0 +1,107 @@
+
++-------------------------------------------+
+  SISTEMA DE GESTION DE TALLER
+  Taller: Autoservicio El Lago
++-------------------------------------------+
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion (0-6): 
+--- MENU VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos
+0. Volver
+Seleccione una opcion (0-5): 
+--- ACTUALIZAR VEHICULO ---
+Placa del vehiculo: ----------------------------------------
+ID 1 | AB123CD | Toyota Corolla 2015 | 46000 km
+Propietario: Maria Gonzalez (V-12345678, tel. 0414-1112233)
+Ingrese los datos nuevos (la placa y el kilometraje no se cambian aqui):
+Marca: Modelo: Anio: Propietario: Cedula del propietario: Telefono del propietario: Desea guardar los cambios? (S/N): ERROR: Datos no validos (anio entre 1950 y 2027, cedula valida, campos no vacios).
+
+--- MENU VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos
+0. Volver
+Seleccione una opcion (0-5): 
+--- BUSCAR VEHICULO ---
+1. Por ID
+2. Por placa exacta
+3. Por propietario (parcial)
+Seleccione opcion (1-3): Placa: ----------------------------------------
+ID 1 | AB123CD | Toyota Corolla 2015 | 46000 km
+Propietario: Maria Gonzalez (V-12345678, tel. 0414-1112233)
+
+--- MENU VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos
+0. Volver
+Seleccione una opcion (0-5): 
++-------------------------------------------+
+  SISTEMA DE GESTION DE TALLER
+  Taller: Autoservicio El Lago
++-------------------------------------------+
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion (0-6): 
+--- MENU REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto
+3. Entrada de mercancia
+4. Cambiar precio
+5. Eliminar repuesto
+6. Listar repuestos
+0. Volver
+Seleccione una opcion (0-6): 
+--- REGISTRAR REPUESTO (Escriba CANCELAR para abortar) ---
+Codigo: Nombre: Marca: Precio: Stock: Stock minimo: Desea guardar este repuesto? (S/N): ERROR: Datos no validos. Revise: precio > 0, stock y stock minimo >= 0, campos no vacios.
+
+--- MENU REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto
+3. Entrada de mercancia
+4. Cambiar precio
+5. Eliminar repuesto
+6. Listar repuestos
+0. Volver
+Seleccione una opcion (0-6): Codigo o parte del nombre: Ningun repuesto coincide con 'TST'.
+
+--- MENU REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto
+3. Entrada de mercancia
+4. Cambiar precio
+5. Eliminar repuesto
+6. Listar repuestos
+0. Volver
+Seleccione una opcion (0-6): 
++-------------------------------------------+
+  SISTEMA DE GESTION DE TALLER
+  Taller: Autoservicio El Lago
++-------------------------------------------+
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion (0-6): Desea salir del programa? (S/N): Hasta luego.
